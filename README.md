@@ -173,3 +173,4 @@ and the usual closing slide ends it. Guides post as carousels only, even when re
 | `history.json` | Log of published posts, used to avoid repeats |
 | `.github/workflows/post.yml` | The schedule and pipeline |
 | `drafts/`, `images/` | Created automatically by the workflow |
+| `manual-posts/` | Hand-made posts with captions and source files (not used by the agent) |
