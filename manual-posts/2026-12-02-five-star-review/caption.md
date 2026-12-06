@@ -5,6 +5,6 @@ Thank you to our Etsy customer for the 5-star review! 💖⚡ These ReVolt team 
 Want a set for YOUR team? We make custom name and team charms in any colors. Send us a message! 💬
 
 🎄 Use code XMAS26 for FREE SHIPPING through December 15
-🛍️ Shop on Etsy: [YOUR ETSY SHOP LINK]
+🛍️ Shop on Etsy: https://3dcharged.etsy.com
 
 #bagcharms #3dprinted #customkeychain #teamgifts #cheer #allstarcheer #customerreview #shopsmall #etsyfinds #stockingstuffers

@@ -9,7 +9,7 @@ Looking for the perfect stocking stuffer or team gift? Every 3D Charged bag char
 
 ✨ Use code XMAS26 at checkout for FREE SHIPPING
 📅 Now through December 15
-🛍️ Shop on Etsy: [YOUR ETSY SHOP LINK]
+🛍️ Shop on Etsy: https://3dcharged.etsy.com
 
 Want something custom for your team? Send us a message! 💬
 

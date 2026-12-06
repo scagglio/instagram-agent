@@ -9,7 +9,7 @@ A whole bin of fresh letter charms just came off the printer, with plenty more o
 Perfect for stocking stuffers, team gifts, and backpacks. 🎒
 
 🎄 Use code XMAS26 for FREE SHIPPING through December 15
-🛍️ Shop on Etsy: [YOUR ETSY SHOP LINK]
+🛍️ Shop on Etsy: https://3dcharged.etsy.com/listing/4616070087
 
 Want a custom set? Send us a message! 💬
 

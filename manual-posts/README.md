@@ -15,5 +15,4 @@ Use the `-4x5` file for the Instagram/Facebook feed and the `-square` file where
 | [2026-12-03-charm-bar-video](2026-12-03-charm-bar-video/) | `3dcharged-charm-bar-reel-9x16.mp4`, `3dcharged-charm-bar-feed-4x5.mp4` | Reel (IG/FB/TikTok) plus feed video; posting tips in the caption file |
 | [2026-12-04-kiera-charm](2026-12-04-kiera-charm/) | `kiera-charm-4x5.png`, `kiera-charm-square.png` | KIERA glitter crown charm |
 
-Some captions still contain the placeholder `[YOUR ETSY SHOP LINK]`. Swap in the shop link
-(or "link in bio" on Instagram and TikTok) before posting.
+Instagram and TikTok captions can't hold clickable links, so swap the Etsy line for "link in bio" there.

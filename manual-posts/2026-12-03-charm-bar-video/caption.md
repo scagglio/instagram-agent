@@ -11,7 +11,7 @@ A whole bed of fresh letter charms, straight off the printer. Pick your letters,
 Perfect for stocking stuffers, team gifts, and backpacks. 🎒
 
 🎄 Use code XMAS26 for FREE SHIPPING through December 15
-🛍️ Shop on Etsy: link in bio  (on Facebook, paste [YOUR ETSY SHOP LINK] here)
+🛍️ Shop on Etsy: link in bio  (on Facebook, paste https://3dcharged.etsy.com/listing/4616070087 here)
 
 #bagcharms #bagcharmbar #3dprinting #3dprinted #timelapse #customkeychain #namecharm #teamgifts #stockingstuffers #shopsmall #etsyfinds
 
